@@ -1,0 +1,17 @@
+{
+  "name": "zarin-coin-price",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zarin coin price display website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test:db": "node test-db.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
